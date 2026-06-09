@@ -1,0 +1,8 @@
+{
+  "name": "christening-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The Christening — reserves a globally-unique Potion name and writes it to the Klaviyo profile.",
+  "engines": { "node": ">=18" }
+}
